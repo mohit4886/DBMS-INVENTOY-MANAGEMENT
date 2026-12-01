@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>InventoryPro Aurora — Cosmic Supply Chain OS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: { sans: ['"Plus Jakarta Sans"', 'sans-serif'] },
+            animation: {
+              'aurora-slow': 'pulse 9s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+              'shimmer': 'shimmer 3s linear infinite',
+            },
+            keyframes: {
+              shimmer: {
+                '0%, 100%': { opacity: 0.25 },
+                '50%': { opacity: 0.85 },
+              },
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      /* Subtle starry glitter mesh overlay */
+      .glitter-bg {
+        background-image:
+          radial-gradient(rgba(192, 132, 252, 0.28) 1px, transparent 1px),
+          radial-gradient(rgba(56, 189, 248, 0.24) 1px, transparent 1px),
+          radial-gradient(rgba(52, 211, 153, 0.22) 1px, transparent 1px);
+        background-size: 64px 64px, 96px 96px, 128px 128px;
+        background-position: 0 0, 24px 36px, 48px 18px;
+      }
+      .dark .glitter-bg {
+        background-image:
+          radial-gradient(rgba(216, 180, 254, 0.35) 1px, transparent 1px),
+          radial-gradient(rgba(56, 189, 248, 0.28) 1px, transparent 1px),
+          radial-gradient(rgba(52, 211, 153, 0.24) 1px, transparent 1px);
+      }
+    </style>
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+  </head>
+  <body class="bg-gradient-to-br from-indigo-100 via-purple-100 to-emerald-100 dark:from-[#0b0719] dark:via-[#140c2e] dark:to-[#071a24] text-slate-900 dark:text-slate-100 antialiased selection:bg-fuchsia-500/30 selection:text-fuchsia-200 transition-colors duration-300">
+    <div id="root"></div>
+  </body>
+</html>
