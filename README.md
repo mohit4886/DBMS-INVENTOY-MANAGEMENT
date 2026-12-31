@@ -32,4 +32,6 @@ A vibrant, glassmorphic, production-ready B2B Inventory Management SaaS built wi
    npm install
    npm start
    ```
+!(img/img1.png)
+!(img/img2.png)
 >>>>>>> 167c099e (Initial commit)
